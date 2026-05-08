@@ -1,0 +1,49 @@
+# Binários e builds
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sqlite
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.bak
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Pacotes NuGet
+packages/
+*.nupkg
+
+# Logs de teste
+TestResults/
+*.trx
+
+# Cobertura de código
+*.coverage
+coverage.json
+
+# Secrets e configurações locais
+appsettings.Local.json
+secrets.json
+*.local
